@@ -180,6 +180,7 @@ describe('Functional colours', () => {
       it('sets a Sass variable with the functional colour value', async () => {
         const sass = `
           @use "settings/colours-functional" as *;
+          @use "helpers/colour" as *;
 
           :root {
             result: $govuk-${functionalColourName}-colour == govuk-functional-colour(${functionalColourName});
