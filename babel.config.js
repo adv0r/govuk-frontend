@@ -14,6 +14,7 @@ module.exports = function (api) {
           browserslistEnv: 'node'
         }
       ]
-    ]
+    ],
+    plugins: ['babel-plugin-transform-import-meta']
   }
 }

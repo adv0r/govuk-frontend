@@ -72,6 +72,7 @@
     "@types/vinyl": "^2.0.12",
     "@typescript-eslint/eslint-plugin": "^8.39.0",
     "@typescript-eslint/parser": "^8.38.0",
+    "babel-plugin-transform-import-meta": "^2.3.3",
     "concurrently": "^9.2.1",
     "cross-env": "^10.1.0",
     "del-cli": "^7.0.0",
